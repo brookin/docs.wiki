@@ -42,3 +42,7 @@ It is better to use the init function for initialisation of global variables. It
 	func InitApp() (string) {
 	        return "myvalue"
 	}
+
+## gob: decoding into local type *map[uint64][]uint8, received remote type
+
+错误原因：A版本的客户端写数据，B版本的服务端读数据导致
