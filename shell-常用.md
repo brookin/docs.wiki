@@ -8,3 +8,9 @@ do
 	sh xx.sh $d;
 done
 ```
+
+## 排序&去重
+
+`sort -u` 去重，作用于全局
+`uniq` 去重，仅作用于相邻行
+`uniq | sort` 等同于 `sort -u`
