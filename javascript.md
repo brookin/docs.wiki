@@ -1,0 +1,14 @@
+## 判断是否是数字
+
+```
+var str = "37";
+var n = Number(str);
+if (!isNaN(n))
+{
+    alert("是数字");
+}
+```
+
+注意：在 JavaScript 中，对于省略写法（如：".3"、"-.3"）、科学计数法（如："3e7"、"3e-7"）、十六进制数（如："0xFF"、"0x3e7"）均被认定为数字格式，这类字符串都可以用 Number 转化成数字。
+
+isNaN() 返回一个 Boolean 值，指明提供的值是否是 NaN ，NaN 的意思是 not a number（不是一个数字）。
