@@ -97,3 +97,32 @@ var sAbc = '1a啊啊22飞3地方a';
 alert(cutStrForNum(sAbc, 3));
 ```
 
+## array append
+
+https://stackoverflow.com/questions/351409/how-to-append-something-to-an-array
+
+```
+// initialize array
+var arr = [
+  "Hi",
+  "Hello",
+  "Bonjour"
+];
+
+// append new value to the array
+arr.push("Hola");
+
+console.log(arr);
+
+// initialize array
+var arr = ["Hi", "Hello", "Bonjour", "Hola"];
+
+// append multiple values to the array
+arr.push("Salut", "Hey");
+
+// display all values
+for (var i = 0; i < arr.length; i++) {
+  console.log(arr[i]);
+}
+
+```
