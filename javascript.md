@@ -49,3 +49,51 @@ var assoc_pagine = new Array();
 assoc_pagine["home"]=0;
 ```
 
+## 字符串截取
+
+```
+/**
+ * 返回字符的字节长度（汉字算2个字节）
+ * @param {string}
+ * @returns {number}
+ */
+
+var getByteLen = function (val) {
+    var len = 0;
+    for (var i = 0; i < val.length; i++) {
+        if (val[i].match(/[^\x00-\xff]/ig) != null) //全角
+            len += 2;
+        else
+            len += 1;
+    };
+    return len;
+}
+var sAbc = '1a啊啊22飞3地方a';
+var ol = getByteLen(sAbc);
+alert('直接用length取得的字节长度：' + sAbc.length);
+alert('通过getByteLen()方法取得的字节长度：' + ol);
+
+
+/**
+ * 返回字符的字节长度（汉字算2个字节）
+ * @param {string}{number}
+ * @returns {string}   +'...'
+ */
+
+var cutStrForNum = function (str, num) {
+    var len = 0;
+    for (var i = 0; i < str.length; i++) {
+        if (str[i].match(/[^\x00-\xff]/ig) != null) //全角
+            len += 2;
+        else
+            len += 1;
+    }
+    if (len >= num) {
+        newStr = str.substring(0, num) + "...";
+    }
+    return newStr;
+}
+var sAbc = '1a啊啊22飞3地方a';
+alert(cutStrForNum(sAbc, 3));
+```
+
