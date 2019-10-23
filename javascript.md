@@ -126,3 +126,17 @@ for (var i = 0; i < arr.length; i++) {
 }
 
 ```
+## random array element 
+```
+const colors = [
+    '#FFFFFF', 
+    '#F06B4F', 
+    '#F2AE52', 
+    '#B0CD6D', 
+    '#A33120'
+];
+function randomColor(colors) {
+   return colors[Math.floor(Math.random() * colors.length)];
+}
+randomColor(colors); // #B0CD6D ;)
+```
