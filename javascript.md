@@ -126,7 +126,7 @@ for (var i = 0; i < arr.length; i++) {
 }
 
 ```
-## random array element 
+## get random element value from array
 ```
 const colors = [
     '#FFFFFF', 
