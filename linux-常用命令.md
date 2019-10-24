@@ -14,9 +14,9 @@ $ echo $(date -d "20080809 -7 days" +%F)
 sed '/^$/d' test.txt
 ```
 
-方法2：
+方法2：tr 只接受标准输入
 ```
-tr -s "\n" test.txt
+cat test.txt | tr -s "\n"
 ```
 
 方法3： vi 末行模式下执行
