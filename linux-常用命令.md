@@ -18,3 +18,8 @@ sed '/^$/d' test.txt
 ```
 tr -s "\n" test.txt
 ```
+
+方法3： vi 末行模式下执行
+```
+:g/^$/d
+```
