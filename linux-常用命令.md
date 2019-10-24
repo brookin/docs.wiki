@@ -7,3 +7,14 @@ $ echo $(date -d "-7 days" +%F)
 $ echo $(date -d "20080809 -7 days" +%F)
 2008-08-02
 ```
+
+## 删除空行
+方法1：
+```
+sed '/^$/d' test.txt
+```
+
+方法2：
+```
+tr -s "\n" test.txt
+```
