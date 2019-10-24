@@ -23,3 +23,8 @@ tr -s "\n" test.txt
 ```
 :g/^$/d
 ```
+
+方法4：
+```
+awk '/^[^$]/ {print $0}' test.txt
+```
