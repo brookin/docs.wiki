@@ -1,4 +1,4 @@
-# function
+# function tutorial
 
 ## row_number
 
@@ -52,3 +52,34 @@ SELECT regexp_replace("Hello World", "(?i)hello", "Hi");
 输出: `Hi World`
 
 注意："(?i)hello" 是对 "hello" 全部忽略大小写，不是只针对 "h"
+
+
+
+# hivemall
+
+UDF manual
+
+https://github.com/apache/incubator-hivemall/blob/master/resources/ddl/define-all.hive
+
+snippet
+
+```
+drop temporary function if exists tokenize;
+create temporary function tokenize as 'hivemall.tools.text.TokenizeUDF';
+```
+
+function API
+
+https://api-docs.treasuredata.com/en/tools/hive/hivemall_reference/#tokenize
+
+snippet
+
+```
+Signature
+
+   tokenize(string englishText [, boolean toLowerCase])
+
+Description
+
+   TOKENIZE returns the words in an array.
+```
