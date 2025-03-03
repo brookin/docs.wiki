@@ -54,6 +54,21 @@ SELECT regexp_replace("Hello World", "(?i)hello", "Hi");
 注意："(?i)hello" 是对 "hello" 全部忽略大小写，不是只针对 "h"
 
 
+## substring_index
+
+```sql
+SELECT SUBSTRING_INDEX ('www.apache.org', '.', 1) AS v1
+,SUBSTRING_INDEX ('www.apache.org', '.', 2) AS v2
+;
+
+-- substring_index(string A, string delim, int count)
+-- Returns the substring from string A before count occurrences of the delimiter delim
+-- 
+-- 输出
+-- v1: www
+-- v2: www.apache
+```
+
 
 # hivemall
 
