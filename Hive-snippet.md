@@ -1,4 +1,33 @@
+# syntax
+
+## 注释
+
+方法1：
+
+```sql
+#*
+SELECT count(1) cnt 
+FROM tb_name
+WHERE `pt` = '2025-02-25'
+   -- AND `hr` = '15'
+LIMIT 10;
+*#
+```
+
+方法2：
+```
+-- hello comment
+```
+
 # function tutorial
+
+## rlike
+
+匹配数字
+```sql
+select '123456' rlike '^\\d+$';  -- true
+select '123456a' rlike '^\\d+$';  -- false
+```
 
 ## row_number
 
