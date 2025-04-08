@@ -1,3 +1,10 @@
+# alias 
+
+```
+# 显示文件全路径
+alias lf="ls -d $(pwd)/*"
+```
+
 # linux 命令行快捷键
 
 > refer: https://github.com/hokein/Wiki/wiki/Bash-Shell%E5%B8%B8%E7%94%A8%E5%BF%AB%E6%8D%B7%E9%94%AE
