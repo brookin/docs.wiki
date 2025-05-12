@@ -6,6 +6,8 @@ Welcome to the docs wiki!
 # java
 ## hive
 
+[hive time format](https://github.com/brookin/docs/wiki/hive-time-format)
+
 # python
 # mac
 # c
