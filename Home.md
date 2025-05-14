@@ -14,3 +14,6 @@ Welcome to the docs wiki!
 # c++
 # mysql
 # redis
+
+# other
+1. [边际收益递减](https://github.com/brookin/docs/wiki/%E8%BE%B9%E9%99%85%E6%94%B6%E7%9B%8A%E9%80%92%E5%87%8F-%E6%A1%88%E4%BE%8B)
