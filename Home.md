@@ -40,4 +40,4 @@
 6. [常用 手机应用包名称](https://github.com/brookin/docs/wiki/%E5%B8%B8%E8%A7%81%E5%BA%94%E7%94%A8%E5%8C%85%E5%90%8D)
 
 # 理论
-1. [【2025-05-14】边际收益递减 案例](https://github.com/brookin/docs/wiki/%E8%BE%B9%E9%99%85%E6%94%B6%E7%9B%8A%E9%80%92%E5%87%8F-%E6%A1%88%E4%BE%8B)
+1. [[2025-05-14]边际收益递减 案例](https://github.com/brookin/docs/wiki/%E8%BE%B9%E9%99%85%E6%94%B6%E7%9B%8A%E9%80%92%E5%87%8F-%E6%A1%88%E4%BE%8B)
