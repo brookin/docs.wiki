@@ -6,7 +6,7 @@
 1. [mac 快捷键](https://github.com/brookin/docs/wiki/mac-%E5%BF%AB%E6%8D%B7%E9%94%AE)
 
 # 广告
-1. [google 广告相关](https://github.com/brookin/docs/wiki/%5B2025%E2%80%9005%E2%80%9020%5D-google-%E5%B9%BF%E5%91%8A%E7%9B%B8%E5%85%B3)
+1. [[2025‐05‐20] google 广告相关](https://github.com/brookin/docs/wiki/%5B2025%E2%80%9005%E2%80%9020%5D-google-%E5%B9%BF%E5%91%8A%E7%9B%B8%E5%85%B3)
 
 # java
 
