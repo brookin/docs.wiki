@@ -11,7 +11,7 @@
 
 # 广告
 - [[2025-04-30] 广告 CPM](https://github.com/brookin/docs/wiki/%E5%B9%BF%E5%91%8A-CPM)
-- [[2025‐05‐20] google 广告相关](https://github.com/brookin/docs/wiki/%5B2025%E2%80%9005%E2%80%9020%5D-google-%E5%B9%BF%E5%91%8A%E7%9B%B8%E5%85%B3)
+- [[2025‐05‐20] google 广告相关](https://github.com/brookin/docs/wiki/google-%E5%B9%BF%E5%91%8A%E7%9B%B8%E5%85%B3)
 
 # java
 
