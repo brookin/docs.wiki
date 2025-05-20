@@ -13,6 +13,7 @@
 # hive
 
 1. [hive time format](https://github.com/brookin/docs/wiki/hive-time-format)
+2. [hive snippet](https://github.com/brookin/docs/wiki/Hive-snippet)
 
 # python
 
