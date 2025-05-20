@@ -1,4 +1,6 @@
 
+> 2025-05-20
+
 ## gclid
 
 Gclid在Google广告中是指“Google Click Identifier”，即谷歌点击标识符。以下是关于它的详细介绍：
