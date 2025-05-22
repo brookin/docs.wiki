@@ -23,6 +23,7 @@
 
 1. [hive time format](https://github.com/brookin/docs/wiki/hive-time-format)
 2. [hive snippet](https://github.com/brookin/docs/wiki/Hive-snippet)
+3. [inner join vs outer join](https://github.com/brookin/docs/wiki/inner-join-vs-outer-join)
 
 # python
 
