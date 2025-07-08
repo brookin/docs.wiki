@@ -1,3 +1,10 @@
+
+# mac 外接键盘 小引号 展示 § 或 ±，打不出波浪号
+
+解决：下载 `Karabiner Elements` 安装 即可；
+
+
+# 快捷键
 ```
 shift + cmd + ] 切换 tab
 opt + cmd + v 移动
