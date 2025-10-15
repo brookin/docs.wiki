@@ -23,10 +23,17 @@ LIMIT 10;
 
 ## rlike
 
-匹配数字
+### 匹配数字
+
 ```sql
 select '123456' rlike '^\\d+$';  -- true
 select '123456a' rlike '^\\d+$';  -- false
+```
+
+### 忽略大小写
+
+```sql
+name rlike "(?i)airpods"
 ```
 
 ## row_number
