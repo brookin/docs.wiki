@@ -40,6 +40,7 @@
 5. [手机-钱包类APP](https://github.com/brookin/docs/wiki/%E6%89%8B%E6%9C%BA-APP%E2%80%90%E9%92%B1%E5%8C%85%E7%B1%BB)
 6. [常用 手机应用包名称](https://github.com/brookin/docs/wiki/%E5%B8%B8%E8%A7%81%E5%BA%94%E7%94%A8%E5%8C%85%E5%90%8D)
 7. [[2025-05-21]FV 复利 计算](https://github.com/brookin/docs/wiki/FV-%E5%92%8C-%E5%A4%8D%E5%88%A9-%E8%AE%A1%E7%AE%97)
+8. [时间效率 time efficiency](https://github.com/brookin/docs/wiki/01-%E6%97%B6%E9%97%B4%E7%AE%A1%E7%90%86-time-efficiency)
 
 # 理论
 1. [[2025-05-14]边际收益递减 案例](https://github.com/brookin/docs/wiki/%E8%BE%B9%E9%99%85%E6%94%B6%E7%9B%8A%E9%80%92%E5%87%8F-%E6%A1%88%E4%BE%8B)
