@@ -34,6 +34,7 @@
 # 其他技术
 
 1. [正则表达式](https://github.com/brookin/docs/wiki/%E6%AD%A3%E5%88%99%E8%A1%A8%E8%BE%BE%E5%BC%8F%E5%9F%BA%E7%A1%80)
+   * [正则表达式元字符](https://github.com/brookin/docs/wiki/%E6%AD%A3%E5%88%99%E8%A1%A8%E8%BE%BE%E5%BC%8F%E5%85%83%E5%AD%97%E7%AC%A6)
 2. [nginx 相关](https://github.com/brookin/docs/wiki/nginx)
 3. [javascript 相关](https://github.com/brookin/docs/wiki/javascript)
 4. [常用工具](https://github.com/brookin/docs/wiki/%E5%B8%B8%E7%94%A8%E5%B7%A5%E5%85%B7)
