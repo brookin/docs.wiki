@@ -15,6 +15,10 @@
 
 # java
 
+# AI
+
+- [AIGC](https://github.com/brookin/docs/wiki/AIGC)
+
 # NLP
 
 1. [NLP 中文常见示例](https://github.com/brookin/docs/wiki/NLP-%E5%B8%B8%E8%A7%81%E6%B5%8B%E8%AF%95%E7%94%A8%E4%BE%8B)
