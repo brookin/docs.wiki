@@ -1,3 +1,12 @@
+# AI
+1. [AIGC](https://github.com/brookin/docs/wiki/AIGC)
+2. [AI prompt 提示词](https://github.com/brookin/docs/wiki/AI-prompt)
+
+# NLP
+
+1. [NLP 中文常见示例](https://github.com/brookin/docs/wiki/NLP-%E5%B8%B8%E8%A7%81%E6%B5%8B%E8%AF%95%E7%94%A8%E4%BE%8B)
+
+
 # linux
 1. [进程管理](https://github.com/brookin/docs/blob/master/linux/linux_signal.md)
 2. [shell 常用](https://github.com/brookin/docs/wiki/shell-%E5%B8%B8%E7%94%A8)
@@ -14,14 +23,6 @@
 - [[2025‐05‐20] google 广告相关](https://github.com/brookin/docs/wiki/google-%E5%B9%BF%E5%91%8A%E7%9B%B8%E5%85%B3)
 
 # java
-
-# AI
-
-- [AIGC](https://github.com/brookin/docs/wiki/AIGC)
-
-# NLP
-
-1. [NLP 中文常见示例](https://github.com/brookin/docs/wiki/NLP-%E5%B8%B8%E8%A7%81%E6%B5%8B%E8%AF%95%E7%94%A8%E4%BE%8B)
 
 # hive
 
