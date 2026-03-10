@@ -1,6 +1,4 @@
 
-# Ollama API Chat：正确传递 Tools 参数的完整指南
-
 调用 Ollama 的 `/api/chat` 接口时，如何正确传递 `tools`（工具调用）参数的格式，我会给你完整的示例（包括 Python 代码调用和原始 HTTP 请求格式），让你能直接复用。
 
 ### 核心说明
