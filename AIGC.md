@@ -27,6 +27,10 @@ sudo ollama run llama3.2:1b
 sudo ollama run deepseek-r1:7b
 ```
 
+# demo
+
+1. [Ollama API Chat：正确传递 Tools 参数的完整指南](https://github.com/brookin/docs/wiki/Ollama-API-Chat%EF%BC%9A%E6%AD%A3%E7%A1%AE%E4%BC%A0%E9%80%92-Tools-%E5%8F%82%E6%95%B0%E7%9A%84%E5%AE%8C%E6%95%B4%E6%8C%87%E5%8D%97)
+
 参考
 
 1. [Llama（一）：Mac M1芯片运行Llama3_ollama-darwin.zip 下载-CSDN博客](https://blog.csdn.net/hugo_lei/article/details/139330252)
