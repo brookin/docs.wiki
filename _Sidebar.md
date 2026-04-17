@@ -3,16 +3,27 @@
 
 ## 🚀 新手入门
 
-- [[AI-prompt]]
-
+- [[AI-prompt|提示词]]
 - [[AIGC]]
-
-- [[Getting-Started/FAQ|常见问题（FAQ）]]
 
 ## 📖 功能指南
 
 - [[Guides/User-Guide|用户使用指南]]
 
-- [[Guides/API-Usage|API 使用说明]]
+## 📚 技术参考
 
-- [[Guides/Best-Practices|最佳实践]]
+- [[Reference/API-Reference|API 参考文档]]
+
+## 🏗️ 架构设计
+
+- [[Architecture/Overview|架构总览]]
+
+## 🛠️ 部署与运维
+
+- [[DevOps/Troubleshooting|问题排查]]
+
+## 🤝 协作贡献
+
+- [[Contributing/Code-Style|代码规范]]
+
+## 其他杂项
