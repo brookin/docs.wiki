@@ -18,3 +18,6 @@ an act of shamelessly pretending to be gay, and an orgy of midnight snack withou
 中文语料（有标注）
 * https://zhuanlan.zhihu.com/p/80029681
 * https://github.com/SophonPlus/ChineseNlpCorpus/blob/master/datasets/weibo_senti_100k/intro.ipynb
+
+分词解决方案
+* ansj 一个基于n-Gram+CRF+HMM的中文分词的java实现: https://github.com/NLPchina/ansj_seg
